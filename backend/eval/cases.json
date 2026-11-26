@@ -1,0 +1,14 @@
+[
+  {
+    "question": "What is the employee data retention policy?",
+    "expected_keywords": ["retention", "employee", "data"]
+  },
+  {
+    "question": "How should sensitive documents be handled?",
+    "expected_keywords": ["sensitive", "classification", "handle"]
+  },
+  {
+    "question": "Who approves production access?",
+    "expected_keywords": ["approval", "production", "access"]
+  }
+]
